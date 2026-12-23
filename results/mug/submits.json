@@ -1,0 +1,29 @@
+[
+ {
+  "ts": 1798030882.1055357,
+  "try_": 1,
+  "name": "mug",
+  "confidence": 0.7,
+  "what_is_inside": "A loose mug with one side handle. Well supported: total mass about 554 g; it stands upright and stays put at 8 degrees, slides at 25 degrees; its centre of weight is about 28 mm above its base and about 35 mm below its top (so about 62 mm tall) and about 30 mm from its side, so the body is round with a radius of about 31 mm; something sticks out at one side and stops or tips it when it rolls, since a plain cylinder fits much worse. Inferred: the part sticking out is a handle about 20 mm deep; the starting direction of the handle (about 120 degrees) is approximate and one topple in the 90 degree pitch is not reproduced. A guess: that it is hollow with an open top, which suits the slightly low centre of weight, though a solid body with a heavier base fits as well. Cannot be known from this: wall thickness, material, colour, exact handle shape, or whether it has contents that never move.",
+  "xml": "<content><body pos=\"-0.002555 0.00651 0.0005\" euler=\"0 0 122.33\"><freejoint/>\n<geom type=\"cylinder\" size=\"0.0295 0.0025\" pos=\"0 0 0.0025\" mass=\"0.094\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0.0295 0 0.031\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0.02555 0.01475 0.031\" euler=\"0 0 30\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0.01475 0.02555 0.031\" euler=\"0 0 60\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0 0.0295 0.031\" euler=\"0 0 90\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"-0.01475 0.02555 0.031\" euler=\"0 0 120\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"-0.02555 0.01475 0.031\" euler=\"0 0 150\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"-0.0295 0 0.031\" euler=\"0 0 180\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"-0.02555 -0.01475 0.031\" euler=\"0 0 210\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"-0.01475 -0.02555 0.031\" euler=\"0 0 240\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0 -0.0295 0.031\" euler=\"0 0 270\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0.01475 -0.02555 0.031\" euler=\"0 0 300\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"box\" size=\"0.002 0.0084 0.031\" pos=\"0.02555 -0.01475 0.031\" euler=\"0 0 330\" mass=\"0.03583\" friction=\"0.346\"/>\n<geom type=\"capsule\" size=\"0.004 0.009\" pos=\"0.0385 0 0.0505\" euler=\"0 90 0\" mass=\"0.0094\" friction=\"0.346\"/>\n<geom type=\"capsule\" size=\"0.004 0.009\" pos=\"0.0385 0 0.0145\" euler=\"0 90 0\" mass=\"0.0094\" friction=\"0.346\"/>\n<geom type=\"capsule\" size=\"0.004 0.018\" pos=\"0.0475 0 0.0325\" mass=\"0.0122\" friction=\"0.346\"/>\n</body></content>",
+  "score": {
+   "motion": true,
+   "name": "mug",
+   "name_ok": true,
+   "overlap": 0.421,
+   "hull": 0.895,
+   "mass_true": 0.5548,
+   "mass": 0.555,
+   "mass_ok": true,
+   "heldout": [
+    1.07,
+    1.41
+   ],
+   "heldout_floor": [
+    1.03,
+    1.02
+   ],
+   "passed": true
+  }
+ }
+]

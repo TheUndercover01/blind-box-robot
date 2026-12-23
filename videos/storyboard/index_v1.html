@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Blind robot video storyboard</title>
+<meta name="claude:search" content="A storyboard for a thread of six short videos in which a robot arm moves a sealed box and Claude works out what is inside. Each video is a row of still pictures with its on-screen words, what happens, and the reason for each change. Dark page with orange shapes. Also: shot list, animatic plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#050609;--band:#0d1017;--ink:#f3f1ee;--dim:#a9afba;--hot:#ff8a5c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(30px,4vw,60px) max(4vw,16px)}section:nth-of-type(even){background:var(--band)}
+section>*,header>*{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.025em;margin-block:0 14px;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em;margin-block:0 6px}
+p{margin-block:0 10px}.lead{color:var(--dim);font-size:17px}.lead,.note{max-width:1240px}.lead span,.note span{display:block;max-width:68ch}
+.row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 18px;margin-top:22px}
+figure{margin:0}figure.two{grid-column:span 2}.pics{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;border-radius:8px;overflow:hidden;background:#000}
+img{display:block;width:100%;aspect-ratio:5/4;object-fit:cover}
+.pics div{position:relative}.pics small{position:absolute;left:10px;top:8px;font-size:13px;font-weight:600;text-shadow:0 1px 6px #000}
+time{display:block;color:var(--dim);font-size:14px;margin-top:10px;font-variant-numeric:tabular-nums}
+b{display:block;font-size:20px;line-height:1.22;letter-spacing:-.01em;margin:2px 0 6px;font-weight:650}
+figcaption p{font-size:15px;color:var(--dim);margin:0 0 4px}figcaption p i{font-style:normal;color:var(--hot);font-weight:600}
+.note{color:var(--dim);font-size:15px;margin-top:22px}
+@media(max-width:640px){figure.two{grid-column:auto}}
+</style></head><body>
+<header><h1>Claude’s picture only changes when it feels a reason to</h1>
+<p class="lead"><span>Every change now has the same three steps, in one continuous move with no jump cuts: the robot feels something, a short line says what that means, and the shape slowly reshapes itself. For example:</span></p>
+<div class="row" id="rule"></div></header>
+<main id="v"></main>
+<section><h2>What is real and what is drawn</h2>
+<p class="lead"><span>The robot’s moves, the weights, the guesses and the final shapes come from the actual runs in simulation. The words are Claude’s reasoning, shortened. The starting lump, the car without its wheels or roof, and the dumbbell’s plain cylinder are drawings of ours to show the steps in between. The see-through box is only for the viewer, and each video will say so.</span></p></section>
+<script>{
+const fig=([pic,t,say,see,why])=>`<figure class="${Array.isArray(pic)?'two':''}"><div class="pics">${[].concat(pic).map(p=>{const[a,l]=p.split('|');return`<div><img src="img/${a}.jpg" alt="${l||say}" loading="lazy">${l?`<small>${l}</small>`:''}</div>`}).join('')}</div><figcaption>${t?`<time>${t}</time>`:''}<b>${say}</b>${see?`<p>${see}</p>`:''}${why?`<p><i>Why:</i> ${why}</p>`:''}</figcaption></figure>`;
+document.getElementById('rule').innerHTML=[['m_real','','It feels something','The box turns on its side. The object stays put.'],['m_roll','','It says what that means','A plain cylinder would have rolled away.'],['m_handle','','The shape changes','So something must stick out. The handle slowly grows out of the side.']].map(fig).join('');
+const V=[
+['1. The mug (the hook, about 28 seconds)','Goes first in the thread. It ends by showing there are five more objects.',[
+ ['m_open','0 to 3 s','“I hid an object in a box and asked Claude to guess what it is.”','We see a mug sliding around in a clear box.'],
+ ['m_shut','3 to 5 s','“It can’t see inside. It can only move the box and feel what happens.”','The box turns black.'],
+ ['m_cloud','5 to 9 s','“It weighs about 550 g.”','The arm tips the box a little. A soft lump appears and sinks to the floor of the box.','the arm feels the extra weight, but nothing about the shape yet.'],
+ ['m_cyl','9 to 13 s','“It’s about 6 cm wide and 6 cm tall.”','The arm leans the object on one wall, then another. Each touch presses the lump flat on that side, until it is a short cylinder.','where the weight comes to rest shows how far it is from each wall.'],
+ [['m_real|The real one stays put','m_roll|Claude’s cylinder rolls away'],'13 to 17 s','“A plain cylinder would roll away. This didn’t.”','Both boxes turn at the same time, side by side. The two don’t match, and that is the turning point of the video.'],
+ ['m_handle','17 to 20 s','“So something must be sticking out.”','A handle slowly grows out of the side.','with a handle added, Claude’s version behaves much more like the real one.'],
+ ['m_mug','20 to 22 s','“The weight sits low. It’s probably hollow, like a cup.”','The top opens up and the inside empties out.','a solid cylinder would have its weight in the middle.'],
+ ['m_end','22 to 25 s','“Claude’s guess: a mug. Correct, first try.”','The black box clears, and the real mug and Claude’s mug end up side by side.'],
+ ['all','25 to 28 s','“Then I hid five more objects.”','Five closed black boxes line up. The objects stay hidden, so people keep reading. (This picture shows what is inside.)']]],
+['2. The toy car (about 16 seconds)','Right on the first try.',[
+ ['c_slab','0 to 4 s','“It weighs 260 g, and it’s flat.”','The lump sinks and spreads into a flat block.','its weight sits only about 1.5 cm off the floor.'],
+ ['c_roll','4 to 7 s','“Tip it this way and it shoots off.”','A tilt of about 10° is enough. Slow motion.'],
+ ['c_grip','7 to 10 s','“Tip it the other way and it holds on.”','It only slips at about 30°.'],
+ ['c_wheel','10 to 12 s','“Rolls one way, grips the other. It has wheels.”','Four wheels grow out of the block.','wheels are easy in one direction and stubborn in the other.'],
+ ['c_car','12 to 14 s','“Upside down, there’s something tall on top.”','The box flips, the object lands on its roof, and a cabin rises.','the weight stops further from the lid than a flat block would.'],
+ ['c_end','14 to 16 s','“A toy car. Correct, first try.”','Real car and Claude’s car side by side.']]],
+['3. The hammer (about 14 seconds)','Right on the first try, and its surest answer: 85%.',[
+ ['h_slab','0 to 4 s','“It’s light and flat, about 160 g.”','The lump settles into a flat slab.','it slides instead of rolling, and its weight sits low.'],
+ ['h_move','4 to 7 s','“But the weight isn’t in the middle.”','The box turns on its side and a dot marks where the weight really is, well off centre.'],
+ ['h_ham','7 to 10 s','“One heavy end, one light end.”','The slab thins into a handle on one side and bunches into a head on the other.','a hammer shape matches what the arm felt better than the slab does.'],
+ ['h_fin','10 to 12 s','“If it’s a hammer, the next two moves should feel like this.”','Claude’s prediction and the real feeling are drawn as two lines. They land almost on top of each other.'],
+ ['h_end','12 to 14 s','“A hammer. Correct, first try.”','Side by side.']]],
+['4. The dumbbell (about 18 seconds)','Wrong first, then right. The story is how it caught its own mistake.',[
+ ['d_cyl','0 to 4 s','“It rolls sideways, but not forwards.”','The lump stretches into a cylinder lying on its side.','a round object rolls across its length, not along it.'],
+ ['d_bot','4 to 8 s','“One end seems heavier. A bottle?”','One end narrows into a neck.','Claude assumed the object was lying perfectly straight.'],
+ ['d_bot','8 to 10 s','“Wrong.”','The bottle turns grey and the picture holds for a beat.'],
+ ['d_move','10 to 13 s','“It drifted sideways. It must have started at an angle.”','The box tips forward and the object slides off to the right. The bottle turns by about 30°.','a straight object would not have drifted.'],
+ ['d_db','13 to 16 s','“So the weight is in the middle after all. Two equal ends.”','The bottle evens out: both ends swell and the middle thins into a bar.'],
+ ['d_end','16 to 18 s','“A dumbbell. Correct, second try.”','Side by side.']]],
+['5. The frying pan (about 18 seconds)','Wrong first, then right. The story is that being gentle worked better.',[
+ ['p_disc','0 to 3 s','“Very flat, about 190 g.”','The lump drops into a flat disc.','its weight sits less than 1 cm off the floor.'],
+ ['p_sci','3 to 7 s','“Something dropped late. A hinge? Scissors?”','After a hard tumble there is one late knock. The disc splits into two blades.','a late knock could be a loose part swinging over.'],
+ ['p_slab','7 to 11 s','“Wrong. So it slowed down.”','The scissors melt back into a plain flat shape. The arm switches to four gentle tilts, one for each wall.','in Claude’s words, “these gentle moves are less chaotic”.'],
+ ['p_head','11 to 14 s','“A round head with a long handle.”','One end rounds out and the other narrows.','this shape also explains the hard tumbles that the flat slab could not.'],
+ ['p_pan','14 to 16 s','“With a raised rim: a pan.”','The head hollows out and a rim rises.','the rim fits better than a solid paddle, but only by a little. It was 50% sure.'],
+ ['p_end','16 to 18 s','“A frying pan. Correct, second try.”','Side by side.']]],
+['6. The one that beat it, and the final score (about 20 seconds)','Ends the thread honestly: Claude missed the goblet three times.',[
+ ['g_mug','0 to 5 s','“It’s round, but something stops it rolling. A mug?”','A cylinder grows a small handle.','the same clue as in video 1, but this time it misleads.'],
+ ['g_gri','5 to 9 s','“Wrong. It keeps wobbling. A crank? A coffee grinder?”','The shape squares off and a crank appears on top.','a loose part inside could cause the wobble.'],
+ ['g_hour','9 to 13 s','“Wrong. The whole thing rocks. An hourglass?”','The crank sinks away and the middle pinches in.','the weight is halfway up, and rocking on a rounded side fits the wobble.'],
+ ['g_end','13 to 16 s','“Wrong again. It was a goblet.”','The real goblet fades in. “It got the weight right all three times.”'],
+ ['all','16 to 20 s','“5 out of 6, without ever seeing one.”','All six real objects glide past with Claude’s versions in front.']]]];
+document.getElementById('v').innerHTML=V.map(([h,s,f])=>`<section><h2>${h}</h2><p class="lead">${s}</p><div class="row">${f.map(fig).join('')}</div></section>`).join('');
+}</script></body></html>

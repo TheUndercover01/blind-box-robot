@@ -1,0 +1,56 @@
+[
+ {
+  "ts": 1798033131.2949164,
+  "try_": 1,
+  "name": "scissors",
+  "confidence": 0.15,
+  "what_is_inside": "Fairly sure: one loose object of about 191 g that slides (friction about 0.4) and does not roll freely at 12 degrees. Its centre of weight is low, about 6-8 mm above the floor, and it behaves like a flat footprint of roughly 100 x 50 mm. Guess: that it is hinged, based on one late drop and impact in probe 8, and that it is a pair of scissors. A plain rigid slab fits the data equally well (misfit 1.61 against 1.64), so the hinge and the name are not proven. Materials and fine outline cannot be known from these torques.",
+  "xml": "<content><body pos=\"0.003214 -0.006125 0.012735\" euler=\"0 0 -5.431749\"><freejoint/><geom type=\"box\" size=\"0.005 0.022470 0.007041\" pos=\"-0.001350 0.022470 0\" euler=\"0 0 3.441341\" mass=\"0.035122\" friction=\"0.366540\"/><geom type=\"ellipsoid\" size=\"0.014735 0.022984 0.011735\" pos=\"0.014735 -0.028984 0\" mass=\"0.060138\" friction=\"0.366540\"/><body pos=\"0 0 0\"><joint type=\"hinge\" axis=\"0 0 1\" range=\"-40 25\" damping=\"0.0002\" frictionloss=\"0.025312\"/><geom type=\"box\" size=\"0.005 0.022470 0.007041\" pos=\"0.001350 0.022470 0\" euler=\"0 0 -3.441341\" mass=\"0.035122\" friction=\"0.366540\"/><geom type=\"ellipsoid\" size=\"0.014735 0.022984 0.011735\" pos=\"-0.014735 -0.028984 0\" mass=\"0.060138\" friction=\"0.366540\"/></body></body></content>",
+  "score": {
+   "motion": true,
+   "name": "scissors",
+   "name_ok": false,
+   "overlap": 0.248,
+   "hull": 0.579,
+   "mass_true": 0.1918,
+   "mass": 0.1905,
+   "mass_ok": true,
+   "heldout": [
+    1.51,
+    1.07
+   ],
+   "heldout_floor": [
+    0.97,
+    0.98
+   ],
+   "passed": false
+  }
+ },
+ {
+  "ts": 1798034033.3750765,
+  "try_": 2,
+  "name": "frying pan",
+  "confidence": 0.5,
+  "what_is_inside": "Sure: one loose object of about 191 g, friction about 0.38, that slides and does not roll freely. Well supported: a round head about 54 mm across with a narrow handle, about 105 mm long overall, starting with the head toward -x. Its centre of weight is about 38 mm from the head end and 6-8 mm above the floor. This shape fits the first seven chained probes, the four 25 degree tilts and the twist at misfit 0.97-1.30. Less certain: that the head is a hollow pan with a rim and a raised handle. It fits better than a solid paddle or a flat magnifier shape, but only modestly. Rim height (12-19 mm) and handle thickness are guesses. Not explained: the violent tumbles (probes 8-10, 15-18 and 20), where misfit is 1.8-5.1. Materials, colour and surface details cannot be known, and I see no firm evidence of moving parts.",
+  "xml": "<content><body pos=\"-0.021 -0.011 0.001\"><freejoint/><geom type=\"cylinder\" size=\"0.026 0.0015\" pos=\"0 0 0.0015\" mass=\"0.075\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0.0257 0 0.010\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0.02226 0.01285 0.010\" euler=\"0 0 30\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0.01285 0.02226 0.010\" euler=\"0 0 60\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0 0.0257 0.010\" euler=\"0 0 90\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"-0.01285 0.02226 0.010\" euler=\"0 0 120\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"-0.02226 0.01285 0.010\" euler=\"0 0 150\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"-0.0257 0 0.010\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"-0.02226 -0.01285 0.010\" euler=\"0 0 30\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"-0.01285 -0.02226 0.010\" euler=\"0 0 60\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0 -0.0257 0.010\" euler=\"0 0 90\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0.01285 -0.02226 0.010\" euler=\"0 0 120\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"box\" size=\"0.0013 0.0072 0.009\" pos=\"0.02226 -0.01285 0.010\" euler=\"0 0 150\" mass=\"0.0065\" friction=\"0.38\"/><geom type=\"capsule\" size=\"0.0035 0.0235\" pos=\"0.053 0 0.0155\" euler=\"0 90 0\" mass=\"0.038\" friction=\"0.38\"/></body></content>",
+  "score": {
+   "motion": true,
+   "name": "frying pan",
+   "name_ok": true,
+   "overlap": 0.171,
+   "hull": 0.579,
+   "mass_true": 0.1918,
+   "mass": 0.191,
+   "mass_ok": true,
+   "heldout": [
+    1.04,
+    1.02
+   ],
+   "heldout_floor": [
+    0.97,
+    0.98
+   ],
+   "passed": true
+  }
+ }
+]

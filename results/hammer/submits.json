@@ -1,0 +1,29 @@
+[
+ {
+  "ts": 1798033418.3861187,
+  "try_": 1,
+  "name": "hammer",
+  "confidence": 0.85,
+  "what_is_inside": "A small loose hammer lying on its side: a heavy crosswise head and a light handle, one rigid piece that slides and tumbles. Well supported: total mass about 162 g; a flat, low object about 24 mm thick; nearly all the weight in a crosswise head about 67-72 mm long, with a light part extending from its middle; friction about 0.27. An earlier hammer model predicted two new probes (misfit 1.17 and 1.24) before being fitted to them. Less certain: overall length about 90-100 mm, handle thickness about 15 mm, handle mass about 10-15 g; metal head and wooden handle are inferred from estimated densities. Guess: the details of the two head ends. I modelled one round face and one blockier end; a split claw was tried and fitted worse, but it was not retuned, so a claw is not excluded. Not fully explained: in both roll -90 probes the real object makes a second impact at about 1.7 s, probably rolling over against the wall, which my model does not reproduce. Cannot be known: colour, surface detail, exact materials. No sign of a separate moving part was found, but a small one is not excluded.",
+  "xml": "<content><body pos=\"0.000438 -0.000648 0.0125\" euler=\"0 0 46.890257\"><freejoint/><geom type=\"cylinder\" size=\"0.012234 0.0115\" pos=\"-0.021852 0 0\" euler=\"0 90 0\" mass=\"0.050\" friction=\"0.268151\"/><geom type=\"cylinder\" size=\"0.010494 0.0145\" pos=\"0 0 0\" euler=\"0 90 0\" mass=\"0.055\" friction=\"0.268151\"/><geom type=\"box\" size=\"0.0125 0.009189 0.011947\" pos=\"0.021352 -0.001117 0\" euler=\"0 0 -6.702263\" mass=\"0.044\" friction=\"0.268151\"/><geom type=\"capsule\" size=\"0.0075 0.037973\" pos=\"0 -0.033421 0\" euler=\"90 0 0\" mass=\"0.013\" friction=\"0.268151\"/></body></content>",
+  "score": {
+   "motion": true,
+   "name": "hammer",
+   "name_ok": true,
+   "overlap": 0.506,
+   "hull": 0.636,
+   "mass_true": 0.1655,
+   "mass": 0.162,
+   "mass_ok": true,
+   "heldout": [
+    1.36,
+    1.37
+   ],
+   "heldout_floor": [
+    0.98,
+    1.03
+   ],
+   "passed": true
+  }
+ }
+]

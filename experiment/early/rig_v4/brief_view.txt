@@ -1,0 +1,3 @@
+- locate(code): from the steady torques at the end of every turn, tilt and snap, works out the total mass and where the centre of weight sat in the box in each pose, with error bars. Free. When the content rests against a wall, this tells you how far its centre of weight is from that side.
+- plot(code, probes): picture of the measured torques over time for up to 3 probes. Free.
+- look(code, candidate, show_probe): picture of measured against predicted torques for one probe, with 3D views of your own candidate lying in the box before, during and after the move. It never shows the real content. Counts as a candidate run.

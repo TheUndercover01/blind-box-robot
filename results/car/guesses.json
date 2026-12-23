@@ -1,0 +1,45 @@
+[
+ {
+  "ts": 1798026393.1058078,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-66.000000e-3 0 0\"/></content>",
+  "mismatch": 27.881266340675296
+ },
+ {
+  "ts": 1798026393.1228426,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0195 0.034 0.0005\"><freejoint/>\n<geom type=\"box\" size=\"0.0465 0.025 0.009\" pos=\"0 0 0.016\" mass=\"0.17\" friction=\"0.4\"/>\n<geom type=\"box\" size=\"0.024 0.022 0.012\" pos=\"-0.004 0 0.037\" mass=\"0.03\" friction=\"0.4\"/>\n<body pos=\"0.028 0.026 0.011\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.6\"/></body>\n<body pos=\"0.028 -0.026 0.011\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.6\"/></body>\n<body pos=\"-0.028 0.026 0.011\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.6\"/></body>\n<body pos=\"-0.028 -0.026 0.011\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.6\"/></body>\n</body></content>"
+ },
+ {
+  "ts": 1798026522.114097,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.028577 0.027584 0.0005\"><freejoint/>\n<geom type=\"box\" size=\"0.047056 0.026158 0.009\" pos=\"-0.006000 0 0.021062\" mass=\"0.17\" friction=\"0.4\"/>\n<geom type=\"box\" size=\"0.024 0.024158 0.011670\" pos=\"0.002576 0 0.041732\" mass=\"0.03\" friction=\"0.4\"/>\n<body pos=\"0.028 0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.300000\"/></body>\n<body pos=\"0.028 -0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.300000\"/></body>\n<body pos=\"-0.028 0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.300000\"/></body>\n<body pos=\"-0.028 -0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.300000\"/></body>\n</body></content>",
+  "mismatch": 1.1094453600358163
+ },
+ {
+  "ts": 1798026694.3633027,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.034764 0.029417 0.0005\"><freejoint/>\n<geom type=\"box\" size=\"0.044033 0.029451 0.006995\" pos=\"-0.002000 0 0.016089\" mass=\"0.206947\" friction=\"0.35\"/>\n<geom type=\"box\" size=\"0.029535 0.025451 0.011921\" pos=\"0.006314 0 0.035005\" mass=\"0.013053\" friction=\"0.35\"/>\n<body pos=\"0.028 0.027451 0.015158\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.015158 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.278304\"/></body>\n<body pos=\"0.028 -0.027451 0.015158\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.015158 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.278304\"/></body>\n<body pos=\"-0.028 0.027451 0.015158\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.015158 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.278304\"/></body>\n<body pos=\"-0.028 -0.027451 0.015158\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.015158 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.278304\"/></body>\n</body></content>",
+  "mismatch": 1.063535673938429
+ },
+ {
+  "ts": 1798026694.3755634,
+  "kind": "look",
+  "xml": "<content><body pos=\"-0.028577 0.027584 0.0005\"><freejoint/>\n<geom type=\"box\" size=\"0.047056 0.026158 0.009\" pos=\"-0.006 0 0.021062\" mass=\"0.17\" friction=\"0.4\"/>\n<geom type=\"box\" size=\"0.024 0.024158 0.01167\" pos=\"0.002576 0 0.041732\" mass=\"0.03\" friction=\"0.4\"/>\n<body pos=\"0.028 0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.3\"/></body>\n<body pos=\"0.028 -0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 -0.026158 0.011403\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.011403 0.005\" euler=\"90 0 0\" mass=\"0.015\" friction=\"0.3\"/></body>\n</body></content>"
+ },
+ {
+  "ts": 1798026706.8735402,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0185 0.0295 0.0003\"><freejoint/>\n<geom type=\"box\" size=\"0.0455 0.0275 0.0075\" pos=\"-0.001 0 0.0165\" mass=\"0.2\" friction=\"0.35\"/>\n<geom type=\"box\" size=\"0.027 0.0245 0.0125\" pos=\"0.003 0 0.0365\" mass=\"0.02\" friction=\"0.35\"/>\n<body pos=\"0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n</body></content>"
+ },
+ {
+  "ts": 1798026710.7750778,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0145 0.0225 0.0003\" euler=\"0 0 -10\"><freejoint/>\n<geom type=\"box\" size=\"0.0455 0.0275 0.0075\" pos=\"-0.001 0 0.0165\" mass=\"0.2\" friction=\"0.35\"/>\n<geom type=\"box\" size=\"0.027 0.0245 0.0125\" pos=\"0.003 0 0.0365\" mass=\"0.02\" friction=\"0.35\"/>\n<body pos=\"0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n</body></content>"
+ },
+ {
+  "ts": 1798026714.4981222,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0145 0.0225 0.0003\" euler=\"0 0 10\"><freejoint/>\n<geom type=\"box\" size=\"0.0455 0.0275 0.0075\" pos=\"-0.001 0 0.0165\" mass=\"0.2\" friction=\"0.35\"/>\n<geom type=\"box\" size=\"0.027 0.0245 0.0125\" pos=\"0.003 0 0.0365\" mass=\"0.02\" friction=\"0.35\"/>\n<body pos=\"0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n<body pos=\"-0.028 -0.0275 0.0135\"><joint type=\"hinge\" axis=\"0 1 0\" damping=\"0.000001\"/><geom type=\"cylinder\" size=\"0.0135 0.004\" euler=\"90 0 0\" mass=\"0.01\" friction=\"0.3\"/></body>\n</body></content>"
+ }
+]

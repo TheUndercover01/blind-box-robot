@@ -1,0 +1,17 @@
+__pycache__/
+*.pkl
+results/code/panda/
+videos/mv*/
+videos/ov/
+videos/ovt/
+videos/cp/
+videos/out/
+videos/v2/
+videos/v3/
+videos/frames/
+videos/prev/
+videos/site/
+videos/*.log
+videos/*.wav
+videos/*.png
+videos/*.done

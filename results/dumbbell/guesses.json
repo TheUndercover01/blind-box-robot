@@ -1,0 +1,229 @@
+[
+ {
+  "ts": 1798032171.8329482,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.005 0.017 0.0225\" euler=\"-90 0 0\"><freejoint/><geom type=\"sphere\" size=\"0.0225\" pos=\"0 0 0\" mass=\"0.33\" friction=\"0.4\"/><geom type=\"cylinder\" size=\"0.012 0.012\" pos=\"0 0 -0.033\" mass=\"0.072\" friction=\"0.4\"/></body></content>"
+ },
+ {
+  "ts": 1798032174.0209417,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.005 0.017 0.0225\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0225 0.022\" pos=\"0 0 0.003\" mass=\"0.35\" friction=\"0.4\"/><geom type=\"cylinder\" size=\"0.012 0.014\" pos=\"0 0 -0.033\" mass=\"0.052\" friction=\"0.4\"/></body></content>"
+ },
+ {
+  "ts": 1798032324.926841,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.004104 0.018307 0.020635\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020335 0.019153\" pos=\"0 0 0\" mass=\"0.333040\" friction=\"0.258592\"/><geom type=\"cylinder\" size=\"0.016619 0.014865\" pos=\"0 0 -0.034017\" mass=\"0.069960\" friction=\"0.258592\"/></body></content>",
+  "mismatch": 1.1787378026585957
+ },
+ {
+  "ts": 1798032337.7288527,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.004104 0.018307 0.020635\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020335 0.019153\" pos=\"0 0 0\" mass=\"0.333040\" friction=\"0.258592\"/><geom type=\"cylinder\" size=\"0.016619 0.014865\" pos=\"0 0 -0.034017\" mass=\"0.069960\" friction=\"0.258592\"/></body></content>"
+ },
+ {
+  "ts": 1798032645.1740973,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.005443 0.022636 0.020175\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019875 0.021106\" pos=\"0 0 0\" mass=\"0.327745\" friction=\"0.251710\"/><geom type=\"cylinder\" size=\"0.012187 0.005599\" pos=\"0 0 -0.026705\" mass=\"0.022207\" friction=\"0.251710\"/><geom type=\"cylinder\" size=\"0.016809 0.007821\" pos=\"0 0 -0.040125\" mass=\"0.053048\" friction=\"0.251710\"/></body></content>",
+  "mismatch": 1.1814931207596704
+ },
+ {
+  "ts": 1798032863.0231798,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.005441 0.020167 0.019947\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019647 0.009837\" pos=\"0 0 0\" mass=\"0.349196\" friction=\"0.310920\"/><geom type=\"capsule\" size=\"0.004555 0.017278\" pos=\"0 0 -0.027114\" mass=\"0.053804\" friction=\"0.310920\"/></body></content>",
+  "mismatch": 1.9084434399810772
+ },
+ {
+  "ts": 1798032876.3487518,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.010\" pos=\"0 0 0.0092\" mass=\"0.223\" friction=\"0.26\"/><geom type=\"sphere\" size=\"0.0203\" pos=\"0 0 -0.0286\" mass=\"0.12\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.012 0.004\" pos=\"0 0 -0.004\" mass=\"0.06\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032878.559059,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.007\" pos=\"0 0 0.0122\" mass=\"0.20\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.011 0.013\" pos=\"0 0 -0.008\" mass=\"0.09\" friction=\"0.26\"/><geom type=\"sphere\" size=\"0.0135\" pos=\"0 0 -0.0354\" mass=\"0.113\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032881.0511353,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.017\" pos=\"0 0 0.0022\" mass=\"0.31\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.0203 0.017\" pos=\"0 0 -0.0319\" mass=\"0.093\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032883.7367918,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.0215\" pos=\"0 0 -0.0023\" mass=\"0.363\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.010 0.0125\" pos=\"0 0 -0.0364\" mass=\"0.04\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032886.5528162,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.010\" pos=\"0 0 0.0092\" mass=\"0.20\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.018 0.008\" pos=\"0 0 -0.0088\" mass=\"0.11\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.0155 0.008\" pos=\"0 0 -0.0248\" mass=\"0.06\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.013 0.008\" pos=\"0 0 -0.0409\" mass=\"0.033\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032896.8167684,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.0205\" pos=\"0 0 -0.0013\" mass=\"0.345\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.015 0.003\" pos=\"0 0 -0.0248\" mass=\"0.024\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.0095 0.0105\" pos=\"0 0 -0.0383\" mass=\"0.034\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032899.848798,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.019\" pos=\"0 0 0.0002\" mass=\"0.333\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.013 0.0152\" pos=\"0 0 -0.034\" mass=\"0.07\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798032902.9087505,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0055 0.0183 0.0215\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0212 0.019\" pos=\"0 0 0.0002\" mass=\"0.333\" friction=\"0.3\"/><geom type=\"cylinder\" size=\"0.015 0.0152\" pos=\"0 0 -0.034\" mass=\"0.07\" friction=\"0.3\"/></body></content>"
+ },
+ {
+  "ts": 1798033224.5489428,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.006106 0.022607 0.019647\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019347 0.027000\" pos=\"0 0 0\" mass=\"0.299814\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.014223 0.001190\" pos=\"0 0 -0.028190\" mass=\"0.055131\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.009098 0.011295\" pos=\"0 0 -0.040676\" mass=\"0.048055\" friction=\"0.294703\"/></body></content>",
+  "mismatch": 1.1252985485631681
+ },
+ {
+  "ts": 1798033234.4610977,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.006106 0.022607 0.019647\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019347 0.027000\" pos=\"0 0 0\" mass=\"0.299814\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.014223 0.001190\" pos=\"0 0 -0.028190\" mass=\"0.055131\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.009098 0.011295\" pos=\"0 0 -0.040676\" mass=\"0.048055\" friction=\"0.294703\"/></body></content>"
+ },
+ {
+  "ts": 1798033237.8521457,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.005 0.0145 0.0203\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.0235\" pos=\"0 0 0\" mass=\"0.345\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.015 0.002\" pos=\"0 0 -0.0255\" mass=\"0.018\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.010 0.0105\" pos=\"0 0 -0.038\" mass=\"0.040\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033240.7230875,
+  "kind": "look",
+  "xml": "<content><body pos=\"-0.005 0.0175 0.0203\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.0235\" pos=\"0 0 0\" mass=\"0.325\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.015 0.002\" pos=\"0 0 -0.0255\" mass=\"0.022\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.0105 0.0105\" pos=\"0 0 -0.038\" mass=\"0.056\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033283.692916,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.006106 0.022607 0.019647\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019347 0.027000\" pos=\"0 0 0\" mass=\"0.299814\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.014223 0.001190\" pos=\"0 0 -0.028190\" mass=\"0.055131\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.009098 0.011295\" pos=\"0 0 -0.040676\" mass=\"0.048055\" friction=\"0.294703\"/></body></content>"
+ },
+ {
+  "ts": 1798033287.5008388,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.006106 0.022607 0.019647\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019347 0.027000\" pos=\"0 0 0\" mass=\"0.299814\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.014223 0.001190\" pos=\"0 0 -0.028190\" mass=\"0.055131\" friction=\"0.294703\"/><geom type=\"cylinder\" size=\"0.009098 0.011295\" pos=\"0 0 -0.040676\" mass=\"0.048055\" friction=\"0.294703\"/></body></content>"
+ },
+ {
+  "ts": 1798033289.1806774,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.004104 0.018307 0.020635\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020335 0.019153\" pos=\"0 0 0\" mass=\"0.333040\" friction=\"0.258592\"/><geom type=\"cylinder\" size=\"0.016619 0.014865\" pos=\"0 0 -0.034017\" mass=\"0.069960\" friction=\"0.258592\"/></body></content>"
+ },
+ {
+  "ts": 1798033293.9247513,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.004104 0.018307 0.020635\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020335 0.019153\" pos=\"0 0 0\" mass=\"0.333040\" friction=\"0.258592\"/><geom type=\"cylinder\" size=\"0.016619 0.014865\" pos=\"0 0 -0.034017\" mass=\"0.069960\" friction=\"0.258592\"/></body></content>"
+ },
+ {
+  "ts": 1798033295.8411298,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.0215\" pos=\"0 0 -0.0023\" mass=\"0.363\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.010 0.0125\" pos=\"0 0 -0.0364\" mass=\"0.04\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798033300.3448577,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.0215\" pos=\"0 0 -0.0023\" mass=\"0.363\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.010 0.0125\" pos=\"0 0 -0.0364\" mass=\"0.04\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798033301.5208256,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.010\" pos=\"0 0 0.0092\" mass=\"0.27\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.0135 0.0242\" pos=\"0 0 -0.025\" mass=\"0.133\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798033304.4007604,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.0045 0.0183 0.0206\" euler=\"-90 0 0\"><freejoint/><geom type=\"cylinder\" size=\"0.0203 0.010\" pos=\"0 0 0.0092\" mass=\"0.27\" friction=\"0.26\"/><geom type=\"cylinder\" size=\"0.0135 0.0242\" pos=\"0 0 -0.025\" mass=\"0.133\" friction=\"0.26\"/></body></content>"
+ },
+ {
+  "ts": 1798033464.1276796,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"0.000190 0.011524 0.019040\" euler=\"-90 -32.588707 0\"><freejoint/><geom type=\"cylinder\" size=\"0.018740 0.025350\" pos=\"0 0 0\" mass=\"0.224479\" friction=\"0.259321\"/><geom type=\"cylinder\" size=\"0.016827 0.017063\" pos=\"0 0 -0.042414\" mass=\"0.178521\" friction=\"0.259321\"/></body></content>",
+  "mismatch": 1.3138887823190377
+ },
+ {
+  "ts": 1798033470.3807793,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0 0.001 0.0203\" euler=\"-90 -32.6 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.013\" pos=\"0 0 0.030\" mass=\"0.175\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.020 0.013\" pos=\"0 0 -0.030\" mass=\"0.175\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.007 0.017\" pos=\"0 0 0\" mass=\"0.053\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033473.360714,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0 0.001 0.0203\" euler=\"-90 -32.6 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.013\" pos=\"0 0 0.030\" mass=\"0.175\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.020 0.013\" pos=\"0 0 -0.030\" mass=\"0.175\" friction=\"0.27\"/><geom type=\"cylinder\" size=\"0.007 0.017\" pos=\"0 0 0\" mass=\"0.053\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033475.120791,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0 0.001 0.0203\" euler=\"-90 -32.6 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.043\" pos=\"0 0 0\" mass=\"0.403\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033477.752504,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0 0.001 0.0203\" euler=\"-90 -32.6 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.043\" pos=\"0 0 0\" mass=\"0.403\" friction=\"0.27\"/></body></content>"
+ },
+ {
+  "ts": 1798033479.3247201,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0.000190 0.011524 0.019040\" euler=\"-90 -32.588707 0\"><freejoint/><geom type=\"cylinder\" size=\"0.018740 0.025350\" pos=\"0 0 0\" mass=\"0.224479\" friction=\"0.259321\"/><geom type=\"cylinder\" size=\"0.016827 0.017063\" pos=\"0 0 -0.042414\" mass=\"0.178521\" friction=\"0.259321\"/></body></content>"
+ },
+ {
+  "ts": 1798033482.100721,
+  "kind": "compare",
+  "xml": "<content><body pos=\"0.000190 0.011524 0.019040\" euler=\"-90 -32.588707 0\"><freejoint/><geom type=\"cylinder\" size=\"0.018740 0.025350\" pos=\"0 0 0\" mass=\"0.224479\" friction=\"0.259321\"/><geom type=\"cylinder\" size=\"0.016827 0.017063\" pos=\"0 0 -0.042414\" mass=\"0.178521\" friction=\"0.259321\"/></body></content>"
+ },
+ {
+  "ts": 1798033606.470165,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.005984 0.000534 0.020010\" euler=\"-90 -28.265269 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019710 0.010538\" pos=\"0 0 0.028190\" mass=\"0.152243\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.015493 0.017652\" pos=\"0 0 0\" mass=\"0.050919\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.020230 0.017615\" pos=\"0 0 -0.035267\" mass=\"0.199838\" friction=\"0.340930\"/></body></content>",
+  "mismatch": 1.2582947443284633
+ },
+ {
+  "ts": 1798033606.4936292,
+  "kind": "look",
+  "xml": "<content><body pos=\"0.000190 0.011524 0.019040\" euler=\"-90 -32.588707 0\"><freejoint/><geom type=\"cylinder\" size=\"0.018740 0.025350\" pos=\"0 0 0\" mass=\"0.224479\" friction=\"0.259321\"/><geom type=\"cylinder\" size=\"0.016827 0.017063\" pos=\"0 0 -0.042414\" mass=\"0.178521\" friction=\"0.259321\"/></body></content>"
+ },
+ {
+  "ts": 1798033613.20475,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003 -0.0055 0.0203\" euler=\"-90 -28.3 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.014\" pos=\"0 0 0.0318\" mass=\"0.176\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.020 0.014\" pos=\"0 0 -0.0318\" mass=\"0.176\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.008 0.0178\" pos=\"0 0 0\" mass=\"0.051\" friction=\"0.33\"/></body></content>"
+ },
+ {
+  "ts": 1798033615.5406854,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003 -0.0055 0.0203\" euler=\"-90 -28.3 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.014\" pos=\"0 0 0.0318\" mass=\"0.176\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.020 0.014\" pos=\"0 0 -0.0318\" mass=\"0.176\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.008 0.0178\" pos=\"0 0 0\" mass=\"0.051\" friction=\"0.33\"/></body></content>"
+ },
+ {
+  "ts": 1798033616.9366925,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.005984 0.000534 0.020010\" euler=\"-90 -28.265269 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019710 0.010538\" pos=\"0 0 0.028190\" mass=\"0.152243\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.015493 0.017652\" pos=\"0 0 0\" mass=\"0.050919\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.020230 0.017615\" pos=\"0 0 -0.035267\" mass=\"0.199838\" friction=\"0.340930\"/></body></content>"
+ },
+ {
+  "ts": 1798033618.9532108,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.005984 0.000534 0.020010\" euler=\"-90 -28.265269 0\"><freejoint/><geom type=\"cylinder\" size=\"0.019710 0.010538\" pos=\"0 0 0.028190\" mass=\"0.152243\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.015493 0.017652\" pos=\"0 0 0\" mass=\"0.050919\" friction=\"0.340930\"/><geom type=\"cylinder\" size=\"0.020230 0.017615\" pos=\"0 0 -0.035267\" mass=\"0.199838\" friction=\"0.340930\"/></body></content>"
+ },
+ {
+  "ts": 1798033620.352511,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003 -0.0055 0.0203\" euler=\"-90 -28.3 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.003\" pos=\"0 0 0.0428\" mass=\"0.09\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.020 0.003\" pos=\"0 0 -0.0428\" mass=\"0.09\" friction=\"0.33\"/><geom type=\"ellipsoid\" size=\"0.016 0.016 0.021\" pos=\"0 0 0.0195\" mass=\"0.1115\" friction=\"0.33\"/><geom type=\"ellipsoid\" size=\"0.016 0.016 0.021\" pos=\"0 0 -0.0195\" mass=\"0.1115\" friction=\"0.33\"/></body></content>"
+ },
+ {
+  "ts": 1798033622.6967072,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003 -0.0055 0.0203\" euler=\"-90 -28.3 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020 0.003\" pos=\"0 0 0.0428\" mass=\"0.09\" friction=\"0.33\"/><geom type=\"cylinder\" size=\"0.020 0.003\" pos=\"0 0 -0.0428\" mass=\"0.09\" friction=\"0.33\"/><geom type=\"ellipsoid\" size=\"0.016 0.016 0.021\" pos=\"0 0 0.0195\" mass=\"0.1115\" friction=\"0.33\"/><geom type=\"ellipsoid\" size=\"0.016 0.016 0.021\" pos=\"0 0 -0.0195\" mass=\"0.1115\" friction=\"0.33\"/></body></content>"
+ },
+ {
+  "ts": 1798033780.502023,
+  "kind": "tuned",
+  "xml": "<content><body pos=\"-0.003775 -0.002994 0.020651\" euler=\"-90 -28.563936 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 -0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.005171 0.019006\" pos=\"0 0 0\" mass=\"0.031930\" friction=\"0.319908\"/></body></content>",
+  "mismatch": 1.1567864238521042
+ },
+ {
+  "ts": 1798033784.1367676,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003775 -0.002994 0.020651\" euler=\"-90 -28.563936 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 -0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.005171 0.019006\" pos=\"0 0 0\" mass=\"0.031930\" friction=\"0.319908\"/></body></content>"
+ },
+ {
+  "ts": 1798033786.6928082,
+  "kind": "compare",
+  "xml": "<content><body pos=\"-0.003775 -0.002994 0.020651\" euler=\"-90 -28.563936 0\"><freejoint/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.020351 0.012508\" pos=\"0 0 -0.031514\" mass=\"0.185535\" friction=\"0.319908\"/><geom type=\"cylinder\" size=\"0.005171 0.019006\" pos=\"0 0 0\" mass=\"0.031930\" friction=\"0.319908\"/></body></content>"
+ }
+]
