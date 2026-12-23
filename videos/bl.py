@@ -15,6 +15,22 @@ def reset(w=1080,h=1350,spp=24):
     s.view_settings.view_transform='AgX'; s.view_settings.look='AgX - Medium High Contrast'
     s.render.image_settings.file_format='PNG'; s.render.image_settings.color_mode='RGB'
     return s
+def tune(s):
+    """Widescreen render settings. BBR_DEVICE=gpu renders on the graphics card; anything else uses fast CPU settings."""
+    c=s.cycles
+    if os.environ.get('BBR_DEVICE')!='gpu':
+        c.adaptive_threshold=.1; c.max_bounces=3; c.denoising_quality='FAST'; c.denoising_input_passes='RGB'; c.use_light_tree=False; s.render.threads_mode='FIXED'; s.render.threads=1; return
+    P=bpy.context.preferences.addons['cycles'].preferences
+    for kind in('OPTIX','CUDA','HIP','ONEAPI'):
+        try: P.compute_device_type=kind
+        except TypeError: continue
+        P.get_devices(); found=[d for d in P.devices if d.type==kind]
+        if found:
+            for d in P.devices: d.use=d.type==kind
+            c.device='GPU'; c.denoising_use_gpu=True; c.adaptive_threshold=.02
+            if not getattr(tune,'said',0): print('GPU',kind,', '.join(d.name for d in found),flush=True); tune.said=1
+            return
+    sys.exit('No supported GPU found. Check the driver, or run again with --cpu.')
 def mat(name,base=(.8,.8,.8),rough=.4,metal=0,coat=0,emit=None,es=0,**k):
     m=D.materials.new(name); m.use_nodes=True; b=m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value=(*base,1); b.inputs['Roughness'].default_value=rough; b.inputs['Metallic'].default_value=metal; b.inputs['Coat Weight'].default_value=coat; b.inputs['Coat Roughness'].default_value=.08
     if emit: b.inputs['Emission Color'].default_value=(*emit,1); b.inputs['Emission Strength'].default_value=es

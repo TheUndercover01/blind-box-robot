@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:'BBInter';font-weight:500;src:url('fonts/InterDisplay-Medium.otf')}
+@font-face{font-family:'BBInter';font-weight:600;src:url('fonts/InterDisplay-SemiBold.otf')}
+@font-face{font-family:'BBInter';font-weight:700;src:url('fonts/InterDisplay-Bold.otf')}
+@font-face{font-family:'BBInter';font-weight:800;src:url('fonts/InterDisplay-ExtraBold.otf')}
+*{box-sizing:border-box;margin:0}html,body{width:1920px;height:1080px;background:transparent;overflow:hidden;font-family:BBInter,"Inter Display",Inter;color:#fff;-webkit-font-smoothing:antialiased}
+#r{position:absolute;inset:0}.a{position:absolute}.h{font-weight:700;font-size:92px;line-height:1.02;letter-spacing:-.028em;text-shadow:0 2px 30px rgba(0,0,0,.65)}.c{color:#ff8a5c}.m{font-family:"JetBrains Mono";letter-spacing:-.01em}
+.s{font-weight:500;font-size:40px;line-height:1.25;letter-spacing:-.012em;color:#d5dae2;text-shadow:0 1px 16px rgba(0,0,0,.8)}.t{font-size:30px;color:#aab3c0;font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+canvas{position:absolute;left:0;top:0;z-index:2}#r{z-index:1}
+</style><canvas id=c width=1920 height=1080></canvas><div id=r></div><script>
+const E=x=>{x=Math.min(Math.max(x,0),1);return 1-Math.pow(1-x,3)};
+// element that rises in at frame a and leaves at frame b
+function el(html,x,y,cls,a,b,f,o={}){const i=o.now?1:E((f-a)/9),q=b?1-E((f-b)/7):1,v=Math.min(i,q);if(f<a&&!o.now||v<=0)return'';const w=o.w?`width:${o.w}px;`:'';return`<div class="a ${cls}" style="left:${x}px;top:${y+(1-i)*26}px;opacity:${v};${w}${o.st||''}">${html}</div>`}
+const ctx=document.getElementById('c').getContext('2d');let MV={};const S3=x=>{x=Math.min(Math.max(x,0),1);return x*x*(3-2*x)};
+const TICK=' <span style="color:#7ee0c3">✓</span>',CROSS=' <span style="color:#ff5a5a">✗</span>';
+const SL=(o=1)=>`<div class=a style="left:0;top:0;width:1150px;height:1080px;opacity:${o};background:linear-gradient(90deg,rgba(2,3,6,.86) 45%,rgba(2,3,6,0))"></div>`;
+const divider=x=>`<div class=a style="left:${x-4}px;top:0;width:8px;height:1080px;background:#ff8a5c"></div>`;
+const label=(t,x,c,o)=>`<div class=a style="left:${x}px;top:46px;font-size:54px;font-weight:750;letter-spacing:-.015em;color:${c};opacity:${o};text-shadow:0 2px 20px #000;white-space:nowrap">${t}</div>`;
+const RX=1020,BIG=(w,h,a,b,g,ok='',now=0)=>el(`<span class=c>${w}:</span> ${h}${ok}`,RX,800,'h',a,b,g,{now,st:'font-size:94px;font-weight:800;letter-spacing:-.035em;white-space:nowrap;'}),WHY=(t,a,b,g,now=0)=>el(t,RX,926,'s',a,b,g,{now,st:'font-size:50px;color:#fff;font-weight:600;white-space:nowrap;'});
+const V={
+movie(f){let s='';
+ if(f<205){s+=SL(1-.0*f);s+=el('I put one of these<br>in a box.',90,400,'h',0,92,f,{now:1,st:'font-size:104px;'});s+=el('Can Opus 5.6<br>guess it without<br>looking?',90,300,'h',100,196,f,{st:'font-size:96px;'});s+=el('It can only move the box.',90,620,'s c',134,197,f,{st:'font-size:54px;font-weight:650;color:#ff8a5c;'})}
+ else if(f<821){const g=f-205,X=1920-960*S3(g/20),o=S3((g-8)/10);s+=`<div class=a style="left:0;top:0;width:${X}px;height:1080px;background:linear-gradient(rgba(2,3,6,.75),rgba(2,3,6,0) 18%,rgba(2,3,6,0) 86%,rgba(2,3,6,.6))"></div>`+divider(X)+label('Robot moves the box',60,'#fff',o)+label('Opus 5.6 guesses',X+60,'#ff8a5c',o);
+  const x=(a,b)=>el('Only you can see inside.',60,1000,'t',a,b,g,{st:'color:#fff;font-size:36px;'});s+=x(196,290)+x(440,9999);
+  for(const [a,bx,by] of (MV.hits||[])){const t=(g-a)/20;if(t<0||t>1)continue;const c=ctx,q=S3(t);c.save();c.strokeStyle='#ff8a5c';c.shadowColor='#ff8a5c';c.shadowBlur=26;c.globalAlpha=(1-t)*.95;c.lineWidth=6;c.beginPath();c.arc(bx,by,60+210*q,0,7);c.stroke();c.globalAlpha=Math.sin(Math.PI*t);c.fillStyle='#ffd9c8';c.beginPath();c.arc(bx+(1440-bx)*q,by+(430-by)*q,14,0,7);c.fill();c.restore()}
+  const big=(a,t,b,ok='',now=0)=>BIG('GUESS',t,a,b,g,ok,now),R=(t,a,b)=>WHY(t,a,b,g);
+  if(g<481){s+=big(56,'?',94)+R('Feels heavy.',60,92);if(g<250)s+=big(100,'a can?',999)+R('Feels round.',102,182);else s+=big(250,'a can?',306,CROSS,1);s+=R('A can would roll. This didn’t.',192,302)+big(314,'a handle?',388)+R('Something sticks out.',316,384)+big(396,'a cup?',440)+R('Probably hollow.',396,436)+big(448,'a mug',9999,TICK)+R('First try.',454,9999)}
+  else{const h=g-481,k=Math.min(Math.floor(h/27),4),q=h%27;s+=BIG('GUESS',['a toy car','a hammer','a dumbbell','a pan','hourglass'][k],0,99,q,k<4?TICK:CROSS,1)+WHY(['First try.','First try.','Second try.','Second try.','It was a goblet.'][k],0,99,q,1)}}
+ else{const g=f-821;s+=SL(E((g+1)/6));s+=el('5 out of 6.<br>Without looking once.',90,300,'h',2,999,g,{st:'font-size:92px;'});const P=MV.e&&(MV.e[g]||MV.e[g-1]);if(P)P.forEach((p,k)=>{const a=8+k*3,u=E((g-a)/7);if(u>0)s+=`<div class=a style="left:${p[0]*1920-30}px;top:${(1-p[1])*1080-150}px;opacity:${u};transform:scale(${.5+.5*u});font-size:64px;font-weight:800;color:${k==5?'#ff5a5a':'#7ee0c3'};text-shadow:0 2px 12px #000">${k==5?'✗':'✓'}</div>`});s+=el('Claude Opus 5.6, in a physics simulation',90,530,'s c',14,999,g,{st:'font-size:42px;color:#ff8a5c;font-weight:600;'})}
+ return s},
+tools(f){let s='';const M=MV.t2;
+ const tool=(n,h,b,a,z)=>el(`Tool ${n} of 3`,90,330,'c',a,z,f,{st:'font-size:56px;font-weight:750;text-shadow:0 2px 20px #000;'})+el(h,90,398,'h',a+2,z,f,{st:'font-size:150px;'})+el(b,90,580,'h c',a+14,z,f,{st:'font-size:66px;white-space:nowrap;'});
+ if(f<365){s+=SL(f>275?.0+1-S3((f-275)/10):1);s+=el('No camera.',90,370,'h',0,84,f,{now:1,st:'font-size:140px;'});s+=el('How did Opus 5.6 know?',90,550,'h c',20,84,f,{st:'font-size:70px;white-space:nowrap;'});
+  s+=tool(1,'Move it.','Tilt, turn, flip.',94,184)+tool(2,'Feel it.','Every joint feels the pull.',194,268)+tool(3,'Copy it.','Build a guess. Test it.',280,360);
+  if(f>=196&&f<275){const J=M.j[f-188];for(let k=0;k<7;k++){const u=E((f-198-k*3)/8)*(1-E((f-268)/7));if(u<=0)continue;const [x,y]=J[0][k],p=J[1][k],r=18+30*p,c=ctx;c.save();c.globalAlpha=u;const G=c.createRadialGradient(x,y,0,x,y,r*2.1);G.addColorStop(0,`rgba(255,138,92,${.55+.45*p})`);G.addColorStop(1,'rgba(255,138,92,0)');c.fillStyle=G;c.beginPath();c.arc(x,y,r*2.1,0,7);c.fill();c.fillStyle='#fff3ec';c.beginPath();c.arc(x,y,8+7*p,0,7);c.fill();c.restore()}}}
+ else if(f<740){const g=f-365,X=960*S3(g/18),o=S3((g-8)/10)*(1-S3((g-364)/10));s+=`<div class=a style="left:${X-960}px;top:0;width:960px;height:1080px;background:linear-gradient(rgba(2,3,6,.75),rgba(2,3,6,0) 18%)"></div>`+divider(X)+label('Real box',X-900,'#fff',o)+label('Opus 5.6’s copy',RX,'#ff8a5c',o);
+  const B=(w,h,a,b,ok='',now=0)=>BIG(w,h,a,b,g,ok,now),R=(t,a,b)=>WHY(t,a,b,g);
+  s+=(g<112?B('TEST','a can',14,0):B('TEST','a can',112,180,CROSS,1))+B('TEST','add a handle',188,314)+B('GUESS','a mug',322,367,TICK);
+  s+=R('Both boxes make the same move.',22,78)+R('The can rolls. The real one doesn’t.',86,180)+R('Same move again.',204,256)+R('Now it stops too.',264,314)+R('Its first answer. Correct.',330,367);
+  const al=S3((g-16)/12)*(1-S3((g-314)/10)),two=g>=186,fade=two?1:1-S3((g-150)/16),p=M.prog[g]*19,line=(v,c,w)=>{const P=[];for(let i=0;i<=p+1e-6;i++)P.push([i,v[i]]);const k=Math.floor(p),r=p-k;if(r>0&&k<19)P.push([p,v[k]*(1-r)+v[k+1]*r]);const q=P.map(([i,y])=>[1586+270*i/19,430+170*(1-(y+.24)/.38)]),e=q[q.length-1];return`<polyline fill=none stroke="${c}" stroke-width=${w} stroke-linecap=round stroke-linejoin=round points="${q.map(z=>z.join(',')).join(' ')}"/><circle cx=${e[0]} cy=${e[1]} r=${w+3} fill="${c}"/>`};
+  if(al>0)s+=`<svg class=a width=1920 height=1080 style="left:0;top:0;opacity:${al}"><rect x=1556 y=320 width=330 height=310 rx=22 fill="rgba(4,5,8,.72)"/><g opacity=${fade}>${M.prog[g]>.004?line(M.real,'#fff',7)+line(two?M.handle:M.can,'#ff8a5c',9):''}</g><text x=1586 y=380 font-size=36 font-weight=700 fill="#fff">real</text><text x=1676 y=380 font-size=36 font-weight=700 fill="#ff8a5c">copy</text></svg>`}
+ else{const g=f-740;s+=SL(E(g/10));s+=el('Move.<br>Feel.<br>Copy.',90,250,'h',2,999,g,{st:'font-size:130px;'});s+=el('What should we hide next?',90,690,'h c',16,999,g,{st:'font-size:60px;white-space:nowrap;'});s+=el('Claude Opus 5.6, in a physics simulation',90,800,'t',22,999,g,{st:'font-size:38px;color:#d5dae2;'})}
+ return s}};
+function draw(v,f){ctx.clearRect(0,0,1920,1080);document.getElementById('r').innerHTML=V[v](f)}
+</script>

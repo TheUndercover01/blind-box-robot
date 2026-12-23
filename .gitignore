@@ -15,3 +15,9 @@ videos/*.log
 videos/*.wav
 videos/*.png
 videos/*.done
+videos/mvw*
+videos/mv2w/
+videos/ovw/
+videos/cpw/
+!videos/mvw_hits.json
+!videos/mv2w.json
