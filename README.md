@@ -69,6 +69,7 @@ The model first tested a plain cylinder. When the box tipped onto its side, the 
 | `experiment/early/` | Earlier versions and first tests |
 | `results/` | Per object: moves, torques, true motion, candidate models, submitted answers and reasoning log |
 | `videos/` | Code that renders both videos in Blender Cycles from the recorded motion |
+| `videos-multi-object/` | Code for two more videos, about boxes with several objects inside. [How to run it](videos-multi-object/README.md) |
 
 ## Render the videos on a GPU
 
